@@ -57,56 +57,6 @@ url = "/about/"
 weight = 5
 
 
-[languages.en]
-languageName = "English"
-weight = 2
-title = "Rualytics"
-contentDir = "content/en"
-
-
-[languages.en.params]
-description = ""
-
-
-[languages.en.params.home.profile]
-subtitle = ""
-
-
-[[languages.en.menu.main]]
-identifier = "posts"
-name = "Posts"
-url = "/en/posts/"
-weight = 1
-
-
-[[languages.en.menu.main]]
-identifier = "tags"
-name = "Tags"
-url = "/en/tags/"
-weight = 2
-
-
-[[languages.en.menu.main]]
-identifier = "categories"
-name = "Categories"
-url = "/en/categories/"
-weight = 3
-
-
-[[languages.en.menu.main]]
-identifier = "series"
-name = "Series"
-url = "/en/series/"
-weight = 4
-
-
-[[languages.en.menu.main]]
-identifier = "about"
-name = "About"
-url = "/en/about/"
-weight = 5
-
-
 [params]
 dateFormat = "2 January 2006"
 defaultTheme = "auto"
