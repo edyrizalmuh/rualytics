@@ -1,0 +1,14 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>TIU: Aljabar Murni - series - Rualytics</title>
+        <link>http://localhost:1313/series/tiu-aljabar-murni/</link>
+        <description>TIU: Aljabar Murni - series - Rualytics</description>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Tue, 15 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/series/tiu-aljabar-murni/" rel="self" type="application/rss+xml" /><item>
+    <title>Soal Latihan TIU: Aljabar Murni</title>
+    <link>http://localhost:1313/tiu-aljabar-murni/</link>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-aljabar-murni/</guid>
+    <description><![CDATA[*]]></description>
+</item></channel>
+</rss>

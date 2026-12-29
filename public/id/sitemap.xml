@@ -2,13 +2,56 @@
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:xhtml="http://www.w3.org/1999/xhtml"
     ><url>
-            <loc>http://localhost:1313/konsep-dasar-machine-learning/</loc><lastmod>2026-04-26T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/exploratory-data-analysis/</loc><lastmod>2026-04-05T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/supervised-learning/</loc><lastmod>2026-05-03T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/data-cleaning/</loc><lastmod>2026-04-12T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/unsupervised-and-reinforcement-learning/</loc><lastmod>2026-05-04T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/mekanisme-kerja-machine-learning/</loc><lastmod>2026-05-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/categories/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority><xhtml:link
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa/</loc><lastmod>2026-11-14T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2-1/</loc><lastmod>2026-11-15T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-3/</loc><lastmod>2026-11-16T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-4/</loc><lastmod>2026-11-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal/</loc><lastmod>2026-11-18T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-2/</loc><lastmod>2026-11-19T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-3/</loc><lastmod>2026-11-20T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-4/</loc><lastmod>2026-11-21T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-5/</loc><lastmod>2026-11-22T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-6/</loc><lastmod>2026-11-23T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-campuran/</loc><lastmod>2026-11-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-campuran-2/</loc><lastmod>2026-11-25T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-campuran-3/</loc><lastmod>2026-11-26T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-campuran-4/</loc><lastmod>2026-11-27T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan/</loc><lastmod>2026-11-28T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-2/</loc><lastmod>2026-11-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-3/</loc><lastmod>2026-11-30T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-4/</loc><lastmod>2026-12-01T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-5/</loc><lastmod>2026-12-02T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-6/</loc><lastmod>2026-12-03T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-7/</loc><lastmod>2026-12-04T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-8/</loc><lastmod>2026-12-05T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-9/</loc><lastmod>2026-12-06T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/tiu-operasi-campuran-pecahan-10/</loc><lastmod>2026-12-07T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/tiu-aritmetika-bilangan-bulat/</loc><lastmod>2026-12-08T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/tiu-aritmetika-bilangan-bulat-2/</loc><lastmod>2026-12-09T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tiu-aritmetika-bilangan-bulat-3/</loc><lastmod>2026-12-10T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tiu-aritmetika-bilangan-bulat-4/</loc><lastmod>2026-12-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tiu-aritmetika-langsung/</loc><lastmod>2026-12-12T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tiu-substitusi-satu-variabel/</loc><lastmod>2026-12-13T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tiu-substitusi-dua-variabel/</loc><lastmod>2026-12-14T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tiu-aljabar-murni/</loc><lastmod>2026-12-15T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tiu-soal-cerita-kontekstual/</loc><lastmod>2026-12-16T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tiu-pecahan-berantai/</loc><lastmod>2026-12-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tiu-pecahan-berantai-2/</loc><lastmod>2026-12-18T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tiu-hubungan-tingkatan-derajat-intensitas/</loc><lastmod>2026-12-19T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tiu-hubungan-sebab-akibat/</loc><lastmod>2026-12-20T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tiu-tahapan-siklus/</loc><lastmod>2026-12-21T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tiu-karakteristik-sifat-bawaan/</loc><lastmod>2026-12-22T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tiu-transformasi/</loc><lastmod>2026-12-23T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tiu-sinonim/</loc><lastmod>2026-12-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tiu-antonim/</loc><lastmod>2026-12-25T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tiu-part-to-whole/</loc><lastmod>2026-12-26T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tiu-komposit/</loc><lastmod>2026-12-27T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tiu-komposit-2/</loc><lastmod>2026-12-28T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tiu-kalimat/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tags/analogi/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/categories/analogi-kata-dan-kalimat/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/categories/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
                         rel="alternate"
                         hreflang="en"
                         href="http://localhost:1313/en/categories/"
@@ -17,11 +60,11 @@
                     hreflang="id"
                     href="http://localhost:1313/categories/"
                     /></url><url>
-            <loc>http://localhost:1313/categories/konsep/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/tags/pemula/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/pengantar-visualisasi-dan-storytelling/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/posts/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority><xhtml:link
+            <loc>http://localhost:1313/tags/desimal/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tags/pecahan/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/categories/pecahan-dan-desimal/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/posts/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
                         rel="alternate"
                         hreflang="en"
                         href="http://localhost:1313/en/"
@@ -30,20 +73,7 @@
                     hreflang="id"
                     href="http://localhost:1313/"
                     /></url><url>
-            <loc>http://localhost:1313/tags/storytelling/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/tags/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority><xhtml:link
-                        rel="alternate"
-                        hreflang="en"
-                        href="http://localhost:1313/en/tags/"
-                        /><xhtml:link
-                    rel="alternate"
-                    hreflang="id"
-                    href="http://localhost:1313/tags/"
-                    /></url><url>
-            <loc>http://localhost:1313/tags/visualisasi-data/</loc><lastmod>2026-05-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/tags/machine-learning/</loc><lastmod>2026-05-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/series/pengantar-machine-learning/</loc><lastmod>2026-05-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/series/</loc><lastmod>2026-05-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority><xhtml:link
+            <loc>http://localhost:1313/series/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
                         rel="alternate"
                         hreflang="en"
                         href="http://localhost:1313/en/series/"
@@ -52,16 +82,44 @@
                     hreflang="id"
                     href="http://localhost:1313/series/"
                     /></url><url>
-            <loc>http://localhost:1313/series/pengantar-sains-data/</loc><lastmod>2026-04-12T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/tags/python/</loc><lastmod>2026-04-12T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/tags/microsoft-excel/</loc><lastmod>2026-03-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/series/pengantar-microsoft-excel/</loc><lastmod>2026-03-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/excel-macro/</loc><lastmod>2026-03-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/pivot-table/</loc><lastmod>2026-03-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/categories/tutorial/</loc><lastmod>2026-03-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/tags/neural-network/</loc><lastmod>2026-03-11T15:57:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/pemodelan-nn-menggunakan-scikit-learn-pada-planar-dataset/</loc><lastmod>2026-03-11T15:57:53&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
-            <loc>http://localhost:1313/rencana-series-pengantar-machine-learning/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/tags/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority><xhtml:link
+                        rel="alternate"
+                        hreflang="en"
+                        href="http://localhost:1313/en/tags/"
+                        /><xhtml:link
+                    rel="alternate"
+                    hreflang="id"
+                    href="http://localhost:1313/tags/"
+                    /></url><url>
+            <loc>http://localhost:1313/series/tiu/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-kalimat/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/tags/verbal/</loc><lastmod>2026-12-29T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-komposit/</loc><lastmod>2026-12-28T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-part-to-whole/</loc><lastmod>2026-12-26T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-antonim/</loc><lastmod>2026-12-25T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-sinonim/</loc><lastmod>2026-12-24T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-transformasi/</loc><lastmod>2026-12-23T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>1</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-karakteristik/sifat-bawaan/</loc><lastmod>2026-12-22T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-tahapan/siklus/</loc><lastmod>2026-12-21T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-hubungan-sebab-akibat/</loc><lastmod>2026-12-20T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-hubungan-tingkatan-/-derajat-intensitas/</loc><lastmod>2026-12-19T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tags/aljabar/</loc><lastmod>2026-12-18T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/categories/hubungan-bilangan/</loc><lastmod>2026-12-18T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/tags/hubungan-bilangan/</loc><lastmod>2026-12-18T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-pecahan-berantai/</loc><lastmod>2026-12-18T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-soal-cerita-/-kontekstual/</loc><lastmod>2026-12-16T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-aljabar-murni/</loc><lastmod>2026-12-15T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-substitusi-dua-variabel/</loc><lastmod>2026-12-14T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-substitusi-satu-variabel/</loc><lastmod>2026-12-13T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-aritmetika-langsung/</loc><lastmod>2026-12-12T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/categories/aritmetika/</loc><lastmod>2026-12-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tags/aritmetika/</loc><lastmod>2026-12-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/tags/bilangan-bulat/</loc><lastmod>2026-12-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-aritmetika-bilangan-bulat/</loc><lastmod>2026-12-11T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-operasi-campuran-pecahan/</loc><lastmod>2026-12-07T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-penjumlahan-dan-pengurangan-pecahan-campuran/</loc><lastmod>2026-11-27T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-perkalian-dan-pembagian-desimal/</loc><lastmod>2026-11-23T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
+            <loc>http://localhost:1313/series/tiu-penjumlahan-dan-pengurangan-pecahan-biasa/</loc><lastmod>2026-11-17T06:00:00&#43;08:00</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url><url>
             <loc>http://localhost:1313/authors/</loc><changefreq>weekly</changefreq><priority>0.5</priority><xhtml:link
                         rel="alternate"
                         hreflang="en"

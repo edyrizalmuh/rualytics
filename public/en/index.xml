@@ -2,7 +2,7 @@
     <channel>
         <title>Rualytics</title>
         <link>http://localhost:1313/en/</link>
-        <description>Rualytics is an education blog sharing study notes and practical insights on statistics, data science, and other related topics.</description>
+        <description>Rualytics</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language>
             <atom:link href="http://localhost:1313/en/index.xml" rel="self" type="application/rss+xml" />
         </channel>

@@ -1,0 +1,14 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>TIU: Transformasi - series - Rualytics</title>
+        <link>http://localhost:1313/series/tiu-transformasi/</link>
+        <description>TIU: Transformasi - series - Rualytics</description>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Wed, 23 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/series/tiu-transformasi/" rel="self" type="application/rss+xml" /><item>
+    <title>Soal Latihan TIU: Transformasi</title>
+    <link>http://localhost:1313/tiu-transformasi/</link>
+    <pubDate>Wed, 23 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-transformasi/</guid>
+    <description><![CDATA[*]]></description>
+</item></channel>
+</rss>

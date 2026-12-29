@@ -1,0 +1,14 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>TIU: Antonim - series - Rualytics</title>
+        <link>http://localhost:1313/series/tiu-antonim/</link>
+        <description>TIU: Antonim - series - Rualytics</description>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Fri, 25 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/series/tiu-antonim/" rel="self" type="application/rss+xml" /><item>
+    <title>Soal Latihan TIU: Antonim</title>
+    <link>http://localhost:1313/tiu-antonim/</link>
+    <pubDate>Fri, 25 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-antonim/</guid>
+    <description><![CDATA[*]]></description>
+</item></channel>
+</rss>

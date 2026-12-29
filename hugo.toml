@@ -19,7 +19,7 @@ description = "Rualytics adalah blog edukasi yang men share study note dan pandu
 
 
 [languages.id.params.home.profile]
-subtitle = "Catatan Pembelajaran Statistik, Sains Data, dan Lainnya"
+subtitle = ""
 
 
 [[languages.id.menu.main]]
@@ -65,11 +65,11 @@ contentDir = "content/en"
 
 
 [languages.en.params]
-description = "Rualytics is an education blog sharing study notes and practical insights on statistics, data science, and other related topics."
+description = ""
 
 
 [languages.en.params.home.profile]
-subtitle = "Study Note on Statistics, Data Science, and More"
+subtitle = ""
 
 
 [[languages.en.menu.main]]
@@ -110,7 +110,7 @@ weight = 5
 [params]
 dateFormat = "2 January 2006"
 defaultTheme = "auto"
-description = "Rualytics adalah blog yang membahas tentang data science, machine learning, dan topik terkait lainnya. Blog ini dibuat untuk berbagi pengetahuan dan pengalaman dalam dunia data science, serta memberikan wawasan tentang tren terbaru di bidang ini."
+description = ""
 images = [ "/logo-adaptive.svg" ]
 title = "Rualytics"
 version = "0.4.X"

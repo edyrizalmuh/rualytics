@@ -1,0 +1,14 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>TIU - series - Rualytics</title>
+        <link>http://localhost:1313/series/tiu/</link>
+        <description>TIU - series - Rualytics</description>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Tue, 29 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/series/tiu/" rel="self" type="application/rss+xml" /><item>
+    <title>Soal Latihan TIU: Penjumlahan dan Pengurangan Pecahan Biasa (2)</title>
+    <link>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2/</link>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2/</guid>
+    <description><![CDATA[*]]></description>
+</item></channel>
+</rss>

@@ -97,3 +97,10 @@ h6 {
 article.single h1.single-title {
   font-size: 2.5rem !important;
 }
+
+.katex .colorbox {
+  background-color: var(--math-box-bg) !important;
+  color: var(--math-box-text) !important;
+  padding: 1px 4px;
+  border-radius: 3px;
+}

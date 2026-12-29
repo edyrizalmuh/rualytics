@@ -1,6 +1,6 @@
 +++
 date = '2026-03-24T06:00:00+08:00'
-draft = false
+draft = true
 title = 'Pivot Table'
 translationKey = "pivot-table"
 languages = 'id'

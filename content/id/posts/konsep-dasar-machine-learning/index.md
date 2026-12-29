@@ -1,6 +1,6 @@
 +++
 date = '2026-04-26T06:00:00+08:00'
-draft = false
+draft = true
 title = 'Konsep Dasar Machine Learning'
 translationKey = "intro-to-machine-learning"
 languages = 'id'

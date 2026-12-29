@@ -1,0 +1,14 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>TIU: Part-to-Whole - series - Rualytics</title>
+        <link>http://localhost:1313/series/tiu-part-to-whole/</link>
+        <description>TIU: Part-to-Whole - series - Rualytics</description>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Sat, 26 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/series/tiu-part-to-whole/" rel="self" type="application/rss+xml" /><item>
+    <title>Soal Latihan TIU: Part-to-Whole</title>
+    <link>http://localhost:1313/tiu-part-to-whole/</link>
+    <pubDate>Sat, 26 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-part-to-whole/</guid>
+    <description><![CDATA[*]]></description>
+</item></channel>
+</rss>

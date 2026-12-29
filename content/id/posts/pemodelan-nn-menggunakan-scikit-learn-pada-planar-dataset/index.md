@@ -1,6 +1,6 @@
 +++
 date = '2026-03-11T15:57:53+08:00'
-draft = false
+draft = true
 title = 'Pemodelan Neural Network Menggunakan Scikit Learn pada Planar Dataset'
 translationKey = "nn-planar"
 languages = 'id'

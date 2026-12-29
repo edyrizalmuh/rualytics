@@ -1,0 +1,21 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>TIU: Komposit - series - Rualytics</title>
+        <link>http://localhost:1313/series/tiu-komposit/</link>
+        <description>TIU: Komposit - series - Rualytics</description>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Mon, 28 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/series/tiu-komposit/" rel="self" type="application/rss+xml" /><item>
+    <title>Soal Latihan TIU: Komposit</title>
+    <link>http://localhost:1313/tiu-komposit/</link>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-komposit/</guid>
+    <description><![CDATA[*]]></description>
+</item><item>
+    <title>Soal Latihan TIU: Komposit (2)</title>
+    <link>http://localhost:1313/tiu-komposit-2/</link>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-komposit-2/</guid>
+    <description><![CDATA[*]]></description>
+</item></channel>
+</rss>

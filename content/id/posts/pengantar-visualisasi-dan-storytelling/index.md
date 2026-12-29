@@ -1,6 +1,6 @@
 +++
 date = '2026-05-17T06:00:00+08:00'
-draft = false
+draft = true
 title = 'Pengantar Visualisasi dan Storytelling'
 translationKey = "pengantar-visualisasi-dan-storytelling"
 languages = 'id'

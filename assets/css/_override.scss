@@ -24,3 +24,13 @@ $header-title-font-size: 1.5rem;
 .single .single-title {
   font-size: 2.5rem !important;
 }
+
+:root {
+  --math-box-bg: #e1f5ee;
+  --math-box-text: #0f5132;
+}
+
+html.dark {
+  --math-box-bg: #163b2f;
+  --math-box-text: #a7f3d0;
+}

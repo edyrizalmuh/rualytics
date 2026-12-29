@@ -1,0 +1,56 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Hubungan Bilangan - Kategori - Rualytics</title>
+        <link>http://localhost:1313/categories/hubungan-bilangan/</link>
+        <description>Hubungan Bilangan - Kategori - Rualytics</description>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Fri, 18 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/categories/hubungan-bilangan/" rel="self" type="application/rss+xml" /><item>
+    <title>Soal Latihan TIU: Aritmetika Langsung</title>
+    <link>http://localhost:1313/tiu-aritmetika-langsung/</link>
+    <pubDate>Sat, 12 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-aritmetika-langsung/</guid>
+    <description><![CDATA[*]]></description>
+</item><item>
+    <title>Soal Latihan TIU: Substitusi Satu Variabel</title>
+    <link>http://localhost:1313/tiu-substitusi-satu-variabel/</link>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-substitusi-satu-variabel/</guid>
+    <description><![CDATA[*]]></description>
+</item><item>
+    <title>Soal Latihan TIU: Substitusi Dua Variabel</title>
+    <link>http://localhost:1313/tiu-substitusi-dua-variabel/</link>
+    <pubDate>Mon, 14 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-substitusi-dua-variabel/</guid>
+    <description><![CDATA[*]]></description>
+</item><item>
+    <title>Soal Latihan TIU: Aljabar Murni</title>
+    <link>http://localhost:1313/tiu-aljabar-murni/</link>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-aljabar-murni/</guid>
+    <description><![CDATA[*]]></description>
+</item><item>
+    <title>Soal Latihan TIU: Soal Cerita / Kontekstual</title>
+    <link>http://localhost:1313/tiu-soal-cerita-kontekstual/</link>
+    <pubDate>Wed, 16 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-soal-cerita-kontekstual/</guid>
+    <description><![CDATA[*]]></description>
+</item><item>
+    <title>Soal Latihan TIU: Pecahan Berantai</title>
+    <link>http://localhost:1313/tiu-pecahan-berantai/</link>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-pecahan-berantai/</guid>
+    <description><![CDATA[*]]></description>
+</item><item>
+    <title>Soal Latihan TIU: Pecahan Berantai (2)</title>
+    <link>http://localhost:1313/tiu-pecahan-berantai-2/</link>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/tiu-pecahan-berantai-2/</guid>
+    <description><![CDATA[*]]></description>
+</item></channel>
+</rss>

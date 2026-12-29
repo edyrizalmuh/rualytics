@@ -3,19 +3,33 @@
         <title>Categories - Kategori - Rualytics</title>
         <link>http://localhost:1313/categories/</link>
         <description>Categories - Kategori - Rualytics</description>
-        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Sun, 17 May 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/categories/" rel="self" type="application/rss+xml" /><item>
-    <title>Konsep</title>
-    <link>http://localhost:1313/categories/konsep/</link>
-    <pubDate>Sun, 17 May 2026 06:00:00 &#43;0800</pubDate><author>
+        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Tue, 29 Dec 2026 06:00:00 &#43;0800</lastBuildDate><atom:link href="http://localhost:1313/categories/" rel="self" type="application/rss+xml" /><item>
+    <title>Analogi Kata Dan Kalimat</title>
+    <link>http://localhost:1313/categories/analogi-kata-dan-kalimat/</link>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 &#43;0800</pubDate><author>
         <name>MER</name>
-    </author><guid>http://localhost:1313/categories/konsep/</guid>
+    </author><guid>http://localhost:1313/categories/analogi-kata-dan-kalimat/</guid>
     <description><![CDATA[]]></description>
 </item><item>
-    <title>Tutorial</title>
-    <link>http://localhost:1313/categories/tutorial/</link>
-    <pubDate>Tue, 24 Mar 2026 06:00:00 &#43;0800</pubDate><author>
+    <title>Pecahan Dan Desimal</title>
+    <link>http://localhost:1313/categories/pecahan-dan-desimal/</link>
+    <pubDate>Tue, 29 Dec 2026 06:00:00 &#43;0800</pubDate><author>
         <name>MER</name>
-    </author><guid>http://localhost:1313/categories/tutorial/</guid>
+    </author><guid>http://localhost:1313/categories/pecahan-dan-desimal/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
+    <title>Hubungan Bilangan</title>
+    <link>http://localhost:1313/categories/hubungan-bilangan/</link>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/categories/hubungan-bilangan/</guid>
+    <description><![CDATA[]]></description>
+</item><item>
+    <title>Aritmetika</title>
+    <link>http://localhost:1313/categories/aritmetika/</link>
+    <pubDate>Fri, 11 Dec 2026 06:00:00 &#43;0800</pubDate><author>
+        <name>MER</name>
+    </author><guid>http://localhost:1313/categories/aritmetika/</guid>
     <description><![CDATA[]]></description>
 </item></channel>
 </rss>

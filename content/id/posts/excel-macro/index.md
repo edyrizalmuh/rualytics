@@ -1,6 +1,6 @@
 +++
 date = '2026-03-24T06:00:00+08:00'
-draft = false
+draft = true
 title = 'Pengenalan Macro di Microsoft Excel'
 translationKey = "intro-to-macro"
 languages = 'id'
