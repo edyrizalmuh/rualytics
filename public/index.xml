@@ -3,77 +3,7 @@
         <title>Rualytics</title>
         <link>http://localhost:1313/</link>
         <description>Rualytics adalah blog edukasi yang men share study note dan panduan praktis terkait  statistika, sains data, dan topik terkait lainnya.</description>
-        <generator>Hugo -- gohugo.io</generator><language>id</language><lastBuildDate>Tue, 29 Dec 2026 06:00:00 &#43;0800</lastBuildDate>
+        <generator>Hugo -- gohugo.io</generator><language>id</language>
             <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-        <item>
-    <title>Soal Latihan TIU: Penjumlahan dan Pengurangan Pecahan Biasa</title>
-    <link>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa/</link>
-    <pubDate>Sat, 14 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Penjumlahan dan Pengurangan Pecahan Biasa (2)</title>
-    <link>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2/</link>
-    <pubDate>Tue, 29 Dec 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Penjumlahan dan Pengurangan Pecahan Biasa (2)</title>
-    <link>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2-1/</link>
-    <pubDate>Sun, 15 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-2-1/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Penjumlahan dan Pengurangan Pecahan Biasa (3)</title>
-    <link>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-3/</link>
-    <pubDate>Mon, 16 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-3/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Penjumlahan dan Pengurangan Pecahan Biasa (4)</title>
-    <link>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-4/</link>
-    <pubDate>Tue, 17 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-penjumlahan-dan-pengurangan-pecahan-biasa-4/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Perkalian dan Pembagian Desimal</title>
-    <link>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal/</link>
-    <pubDate>Wed, 18 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Perkalian dan Pembagian Desimal (2)</title>
-    <link>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-2/</link>
-    <pubDate>Thu, 19 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-2/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Perkalian dan Pembagian Desimal (3)</title>
-    <link>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-3/</link>
-    <pubDate>Fri, 20 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-3/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Perkalian dan Pembagian Desimal (4)</title>
-    <link>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-4/</link>
-    <pubDate>Sat, 21 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-4/</guid>
-    <description><![CDATA[*]]></description>
-</item><item>
-    <title>Soal Latihan TIU: Perkalian dan Pembagian Desimal (5)</title>
-    <link>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-5/</link>
-    <pubDate>Sun, 22 Nov 2026 06:00:00 &#43;0800</pubDate><author>
-        <name>MER</name>
-    </author><guid>http://localhost:1313/tiu-perkalian-dan-pembagian-desimal-5/</guid>
-    <description><![CDATA[*]]></description>
-</item></channel>
+        </channel>
 </rss>
